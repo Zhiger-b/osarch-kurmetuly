@@ -1,24 +1,50 @@
 # Lab 6 — Live processes and memory pressure
 
-Pair:                     Driver first half:
-Machine:
-Date:
+Pair: Zhiger            Driver first half: Zhiger
+Machine: Laptop on Linux
+Date: 22.11.26
 
-## What I did
+## 1. One Process, Three Tools
 
-Steps, with commands in code blocks. Not prose about the steps.
+### 1.1 Windows Task Manager
 
-```
-<command>
-<output, trimmed>
-```
+**Process:** `python.exe`
 
-## Result
+| Parameter    | Value  |
+| ------------ | ------ |
+| PID          | N/A    |
+| Memory usage | 13.6MB |
+| CPU usage    | 0.8%   |
 
-## What did not work the first time
+### 1.2 Windows Process Explorer
 
-At least one thing. What I saw, what it turned out to be, what I did about it.
+**Process:** `python.exe`
+
+| Parameter     | Value   |
+| ------------- | ------- |
+| PID           | 6480    |
+| Parent PID    | 9056    |
+| Private Bytes | 16.124K |
+| Working Set   | 23.288K |
+| CPU usage     | <0.01   |
+
+### 1.3 Linux htop
+
+**Process:** `python3`
+
+| Parameter             | Value |
+| --------------------- | ----- |
+| PID                   | 2215  |
+| PPID                  | N/A   |
+| VIRT                  | 25792 |
+| RES                   | 18388 |
+| SHR                   | 8616  |
+| Current process state | S     |
 
 ## Evidence
 
-- [evidence/](evidence/) — one line per file on what it proves
+- [evidence/htop.png](evidence/htop.png) — htop on ubuntu
+- [evidence/task-manager.png](evidence/task-manager.png) — task manager on win11
+- [evidence/process-explorer.png](evidence/process-explorer.png) — process explorer on win11
+- [evidence/memory-pressure.txt](evidence/memory-pressure.txt) — memory pressure on ubuntu
+- [evidence/kernel-log-extract.txt](evidence/kernel-log-extract.txt) — kernel logs (out of memory kill) on ubuntu
