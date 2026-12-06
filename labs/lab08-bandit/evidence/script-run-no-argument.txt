@@ -1,0 +1,2 @@
+usage: ./scripts/bandit.sh <really left it empty?>
+exit code: 1
