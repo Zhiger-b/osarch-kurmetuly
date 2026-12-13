@@ -1,0 +1,464 @@
+===== #01 ===== 
+C:\dojo\logs
+===== #02 ===== 
+desktop-0rf3dv1\admin
+DESKTOP-0RF3DV1
+===== #03 ===== 
+®¤― ―ª  ¨«¨ δ ©« C:\dojo\logs\old γ¦¥ αγι¥αβΆγ¥β.
+θ¨΅ª  Ά® Άΰ¥¬ο ®΅ΰ ΅®βª¨: C:\dojo\logs\old.
+®¤― ―ª  ¨«¨ δ ©« C:\dojo\backup γ¦¥ αγι¥αβΆγ¥β.
+θ¨΅ª  Ά® Άΰ¥¬ο ®΅ΰ ΅®βª¨: C:\dojo\backup.
+===== #04 ===== 
+===== #05 ===== 
+C:\Windows\System32\PING.EXE
+===== #06 ===== 
+   IPv4- ¤ΰ¥α. . . . . . . . . . . . : 192.168.0.105(α­®Ά­®©) 
+===== #07 ===== 
+
+¬ο ®΅ΰ §                      PID ¬ο α¥αα¨¨          ό α¥ ­α         ¬οβμ
+========================= ======== ================ =========== ============
+System Idle Process              0 Services                   0         8 
+System                           4 Services                   0     7ÿ112 
+Registry                       172 Services                   0   100ÿ140 
+smss.exe                       756 Services                   0       576 
+csrss.exe                      988 Services                   0     3ÿ420 
+wininit.exe                   1308 Services                   0     3ÿ192 
+services.exe                  1392 Services                   0    14ÿ032 
+lsass.exe                     1400 Services                   0    23ÿ232 
+svchost.exe                   1532 Services                   0    48ÿ836 
+fontdrvhost.exe               1560 Services                   0       968 
+svchost.exe                   1632 Services                   0    26ÿ640 
+svchost.exe                   1680 Services                   0     5ÿ256 
+svchost.exe                   1880 Services                   0     5ÿ884 
+svchost.exe                   1888 Services                   0     2ÿ572 
+svchost.exe                   1892 Services                   0     8ÿ368 
+svchost.exe                   2024 Services                   0     6ÿ068 
+svchost.exe                   2032 Services                   0     6ÿ140 
+svchost.exe                   1168 Services                   0     2ÿ532 
+svchost.exe                   1352 Services                   0    14ÿ044 
+svchost.exe                   1388 Services                   0     3ÿ624 
+svchost.exe                   2168 Services                   0     7ÿ436 
+svchost.exe                   2180 Services                   0     2ÿ612 
+svchost.exe                   2188 Services                   0     5ÿ280 
+svchost.exe                   2300 Services                   0     5ÿ080 
+svchost.exe                   2360 Services                   0     4ÿ568 
+svchost.exe                   2380 Services                   0     8ÿ808 
+svchost.exe                   2480 Services                   0    13ÿ036 
+svchost.exe                   2612 Services                   0     3ÿ164 
+svchost.exe                   2632 Services                   0     9ÿ384 
+svchost.exe                   2720 Services                   0     7ÿ808 
+svchost.exe                   2836 Services                   0     8ÿ768 
+svchost.exe                   2880 Services                   0    26ÿ340 
+svchost.exe                   2888 Services                   0     3ÿ812 
+svchost.exe                   3012 Services                   0     3ÿ396 
+NVDisplay.Container.exe       3020 Services                   0    29ÿ844 
+dasHost.exe                   2336 Services                   0    10ÿ964 
+svchost.exe                   3140 Services                   0     7ÿ476 
+svchost.exe                   3148 Services                   0     5ÿ160 
+svchost.exe                   3156 Services                   0     2ÿ232 
+wsc_proxy.exe                 3188 Services                   0     4ÿ776 
+Memory Compression            3332 Services                   0 1ÿ131ÿ008 
+svchost.exe                   3352 Services                   0     4ÿ292 
+svchost.exe                   3380 Services                   0     4ÿ924 
+svchost.exe                   3468 Services                   0     6ÿ284 
+svchost.exe                   3644 Services                   0     4ÿ376 
+svchost.exe                   3652 Services                   0     5ÿ380 
+svchost.exe                   4040 Services                   0     5ÿ936 
+svchost.exe                   2956 Services                   0     4ÿ780 
+svchost.exe                   4160 Services                   0    12ÿ064 
+svchost.exe                   4368 Services                   0     3ÿ484 
+svchost.exe                   4376 Services                   0     6ÿ188 
+svchost.exe                   4588 Services                   0    11ÿ564 
+svchost.exe                   4612 Services                   0     7ÿ048 
+svchost.exe                   4620 Services                   0    13ÿ356 
+NortonSvc.exe                 4684 Services                   0   118ÿ900 
+wlanext.exe                   4884 Services                   0     1ÿ908 
+conhost.exe                   4892 Services                   0     1ÿ024 
+nllToolsSvc.exe               5040 Services                   0   135ÿ852 
+spoolsv.exe                   4536 Services                   0    14ÿ684 
+svchost.exe                   5184 Services                   0    12ÿ900 
+svchost.exe                   5228 Services                   0     2ÿ340 
+svchost.exe                   5344 Services                   0     4ÿ852 
+svchost.exe                   5384 Services                   0    22ÿ324 
+svchost.exe                   5520 Services                   0     3ÿ264 
+afwServ.exe                   5620 Services                   0    15ÿ768 
+svchost.exe                   5940 Services                   0    30ÿ188 
+svchost.exe                   5972 Services                   0    64ÿ032 
+GameInputRedistService.ex     5980 Services                   0     5ÿ240 
+MuseAuthService.exe           5992 Services                   0    13ÿ952 
+plasticd.exe                  6024 Services                   0    43ÿ600 
+ijplmsvc.exe                  6032 Services                   0     3ÿ084 
+RtkAudUService64.exe          6056 Services                   0     6ÿ172 
+wallpaperservice32.exe        6064 Services                   0     2ÿ304 
+nvcontainer.exe               6072 Services                   0    23ÿ688 
+XtuService.exe                6080 Services                   0     9ÿ328 
+jhi_service.exe               6088 Services                   0     1ÿ712 
+XboxService.exe               6108 Services                   0     3ÿ868 
+VpnSvc.exe                    6120 Services                   0    28ÿ084 
+svchost.exe                   6128 Services                   0     5ÿ924 
+WMIRegistrationService.ex     6136 Services                   0     2ÿ452 
+GigabyteUpdateService.exe      376 Services                   0     2ÿ588 
+svchost.exe                   5268 Services                   0     2ÿ732 
+svchost.exe                   5552 Services                   0     3ÿ572 
+svchost.exe                   5704 Services                   0     1ÿ896 
+svchost.exe                   6148 Services                   0    13ÿ956 
+MsMpEng.exe                   6176 Services                   0   438ÿ356 
+MpDefenderCoreService.exe     6200 Services                   0    13ÿ060 
+svchost.exe                   6216 Services                   0     2ÿ160 
+svchost.exe                   6368 Services                   0     4ÿ464 
+svchost.exe                   6672 Services                   0     2ÿ560 
+svchost.exe                   6688 Services                   0     2ÿ180 
+svchost.exe                   7748 Services                   0     6ÿ020 
+aswEngSrv.exe                 9320 Services                   0    67ÿ308 
+svchost.exe                   9404 Services                   0     8ÿ972 
+DefenderAiPlatformHost.ex     9684 Services                   0       948 
+dllhost.exe                   9476 Services                   0     6ÿ836 
+svchost.exe                   9616 Services                   0     2ÿ596 
+svchost.exe                  10864 Services                   0     4ÿ632 
+svchost.exe                  11208 Services                   0     7ÿ060 
+AggregatorHost.exe           10976 Services                   0    11ÿ832 
+WmiPrvSE.exe                 11268 Services                   0    15ÿ220 
+NisSrv.exe                   11712 Services                   0     7ÿ036 
+svchost.exe                  12700 Services                   0    17ÿ024 
+MoUsoCoreWorker.exe          12756 Services                   0    43ÿ928 
+svchost.exe                  13232 Services                   0    21ÿ880 
+svchost.exe                   8376 Services                   0    15ÿ488 
+svchost.exe                  12720 Services                   0     7ÿ532 
+svchost.exe                  13852 Services                   0    18ÿ268 
+svchost.exe                  12428 Services                   0     7ÿ436 
+svchost.exe                  15256 Services                   0    11ÿ580 
+SecurityHealthService.exe    18508 Services                   0    18ÿ260 
+EasyTuneEngineService.exe    20900 Services                   0    11ÿ648 
+svchost.exe                  10904 Services                   0     3ÿ108 
+svchost.exe                   7104 Services                   0     2ÿ876 
+svchost.exe                  19460 Services                   0     1ÿ968 
+svchost.exe                  22572 Services                   0     4ÿ620 
+svchost.exe                  23640 Services                   0     4ÿ168 
+svchost.exe                  26512 Services                   0    15ÿ112 
+armsvc.exe                   29060 Services                   0     3ÿ248 
+svchost.exe                  20752 Services                   0    22ÿ576 
+cowork-svc.exe               10104 Services                   0     9ÿ136 
+OfficeClickToRun.exe         22228 Services                   0    54ÿ968 
+AppVShNotify.exe             14256 Services                   0     6ÿ616 
+SearchIndexer.exe            26116 Services                   0    58ÿ344 
+gamingservices.exe           29840 Services                   0    44ÿ044 
+gamingservicesnet.exe        16756 Services                   0     8ÿ832 
+csrss.exe                     9176 Console                   15     6ÿ912 
+winlogon.exe                 31936 Console                   15     9ÿ928 
+fontdrvhost.exe               2828 Console                   15     8ÿ796 
+dwm.exe                      31344 Console                   15    74ÿ340 
+NVDisplay.Container.exe      18256 Console                   15    37ÿ484 
+nvcontainer.exe              16472 Console                   15    32ÿ784 
+svchost.exe                  29460 Services                   0     5ÿ700 
+DefenderSessionHelper.exe    18872 Console                   15     4ÿ284 
+nvcontainer.exe              26848 Console                   15    93ÿ256 
+sihost.exe                   26184 Console                   15    32ÿ856 
+svchost.exe                  34608 Console                   15    32ÿ776 
+svchost.exe                  10668 Console                   15     8ÿ268 
+svchost.exe                  27584 Console                   15    38ÿ756 
+GCC.exe                      12764 Console                   15    24ÿ396 
+wallpaper32.exe              31292 Console                   15    31ÿ688 
+explorer.exe                 19708 Console                   15   202ÿ632 
+taskhostw.exe                 3452 Console                   15    20ÿ256 
+svchost.exe                  29276 Console                   15    50ÿ244 
+StartMenuExperienceHost.e     6116 Console                   15    82ÿ936 
+RuntimeBroker.exe            32120 Console                   15    31ÿ416 
+SearchApp.exe                19476 Console                   15   281ÿ764 
+RuntimeBroker.exe            34884 Console                   15    45ÿ792 
+RuntimeBroker.exe            22316 Console                   15    23ÿ456 
+ctfmon.exe                   31132 Console                   15    22ÿ796 
+TabTip.exe                   18632 Console                   15    16ÿ124 
+TextInputHost.exe            13104 Console                   15    72ÿ652 
+PhoneExperienceHost.exe      32332 Console                   15   133ÿ316 
+RPMDaemon.exe                29584 Console                   15    11ÿ324 
+SecurityHealthSystray.exe     7664 Console                   15     9ÿ484 
+RtkAudUService64.exe         34200 Console                   15     9ÿ420 
+vgtray.exe                   19484 Console                   15     7ÿ632 
+NortonUI.exe                 22204 Console                   15    48ÿ196 
+MuseHub.exe                  21816 Console                   15   125ÿ336 
+ApplicationFrameHost.exe      8012 Console                   15    24ÿ252 
+Microsoft.Media.Player.ex    26836 Console                   15     1ÿ488 
+RuntimeBroker.exe             6524 Console                   15    26ÿ752 
+OneDrive.exe                 35736 Console                   15   127ÿ708 
+Bloody7.exe                  33704 Console                   15    83ÿ268 
+SystemSettings.exe           36256 Console                   15     1ÿ456 
+UserOOBEBroker.exe           25408 Console                   15     9ÿ684 
+steam.exe                    29200 Console                   15    82ÿ288 
+steamwebhelper.exe            4932 Console                   15   148ÿ508 
+steamservice.exe             20664 Services                   0    11ÿ176 
+steamwebhelper.exe           15104 Console                   15    10ÿ640 
+steamwebhelper.exe           10576 Console                   15   112ÿ096 
+steamwebhelper.exe           28436 Console                   15    30ÿ976 
+steamwebhelper.exe           17680 Console                   15    17ÿ108 
+steamwebhelper.exe           13064 Console                   15   259ÿ816 
+Discord.exe                  22020 Console                   15   244ÿ092 
+RiotClientServices.exe       30332 Console                   15    89ÿ220 
+Discord.exe                  22112 Console                   15    30ÿ732 
+Discord.exe                  17776 Console                   15   103ÿ516 
+Discord.exe                  27404 Console                   15    59ÿ280 
+RiotClientCrashHandler.ex    16064 Console                   15     5ÿ700 
+Discord.exe                  14668 Console                   15   368ÿ540 
+gjagent.exe                  34068 Console                   15    17ÿ180 
+EpicOnlineServicesUserHel    26148 Console                   15    24ÿ524 
+EpicOnlineServicesUserHel    23500 Console                   15    48ÿ236 
+conhost.exe                  27444 Console                   15     7ÿ228 
+AdobeCollabSync.exe          29056 Console                   15    14ÿ336 
+AdobeCollabSync.exe          10460 Console                   15    35ÿ088 
+Discord.exe                  24452 Console                   15    91ÿ188 
+EpicGamesLauncher.exe         8176 Console                   15   124ÿ668 
+EpicWebHelper.exe            28328 Console                   15    37ÿ028 
+CompPkgSrv.exe                2672 Console                   15     9ÿ200 
+EOSOverlayRenderer-Win64-    12620 Console                   15    89ÿ708 
+EOSOverlayRenderer-Win64-     8820 Console                   15    45ÿ496 
+EOSOverlayRenderer-Win64-    19300 Console                   15    31ÿ192 
+EOSOverlayRenderer-Win64-    23384 Console                   15    18ÿ104 
+EpicWebHelper.exe            28464 Console                   15    21ÿ276 
+steamwebhelper.exe           26984 Console                   15   155ÿ304 
+CurseForge.exe               19808 Console                   15   155ÿ304 
+CurseForge.exe               35544 Console                   15   112ÿ244 
+CurseForge.exe               31112 Console                   15    64ÿ720 
+OneDrive.Sync.Service.exe    21108 Console                   15    80ÿ860 
+EOSOverlayRenderer-Win64-    28116 Console                   15    74ÿ420 
+CurseForge.exe               27156 Console                   15   153ÿ820 
+CurseForge.exe               14404 Console                   15   109ÿ736 
+Curse.Agent.Host.exe          2876 Console                   15   136ÿ016 
+conhost.exe                   1424 Console                   15     5ÿ164 
+HuionTablet.exe               1856 Console                   15    34ÿ560 
+Rainmeter.exe                 7452 Console                   15    23ÿ032 
+HuionTabletCore.exe          36020 Console                   15    28ÿ224 
+HuionServer.exe              31808 Console                   15    16ÿ752 
+NortonUI.exe                 22788 Console                   15    13ÿ436 
+NortonUI.exe                  1756 Console                   15     2ÿ020 
+NortonUI.exe                 19728 Console                   15    10ÿ068 
+ShellExperienceHost.exe      33372 Console                   15    67ÿ484 
+RuntimeBroker.exe            12928 Console                   15    24ÿ436 
+PSExpressBroker.exe          26708 Console                   15    94ÿ008 
+PSExpressCore.exe            36520 Console                   15   156ÿ332 
+RuntimeBroker.exe            19412 Console                   15    27ÿ264 
+Adobe Crash Processor.exe    36808 Console                   15     9ÿ176 
+svchost.exe                  28880 Console                   15    11ÿ856 
+MusNotifyIcon.exe            19816 Console                   15       948 
+opera.exe                     9248 Console                   15   713ÿ700 
+opera_crashreporter.exe      30856 Console                   15     7ÿ936 
+opera.exe                    32916 Console                   15   214ÿ828 
+opera.exe                    19668 Console                   15    69ÿ048 
+opera.exe                    10436 Console                   15    21ÿ920 
+opera.exe                    24996 Console                   15   181ÿ844 
+opera.exe                    10108 Console                   15   285ÿ648 
+opera.exe                    36280 Console                   15   387ÿ580 
+opera.exe                    10328 Console                   15   201ÿ940 
+opera.exe                    21444 Console                   15    22ÿ284 
+opera.exe                    30096 Console                   15   816ÿ588 
+opera.exe                    15140 Console                   15   539ÿ408 
+opera.exe                     9816 Console                   15    39ÿ656 
+opera.exe                    23156 Console                   15   207ÿ504 
+opera.exe                     8148 Console                   15   408ÿ212 
+opera.exe                     5860 Console                   15   224ÿ680 
+opera.exe                    29612 Console                   15   293ÿ616 
+opera.exe                    30740 Console                   15   209ÿ404 
+opera.exe                    13032 Console                   15   536ÿ780 
+opera.exe                    11852 Console                   15   401ÿ308 
+opera.exe                    26352 Console                   15   353ÿ316 
+opera.exe                    29700 Console                   15   300ÿ036 
+opera.exe                    23980 Console                   15   431ÿ276 
+opera.exe                    31612 Console                   15   268ÿ188 
+opera.exe                    19980 Console                   15   266ÿ528 
+opera.exe                    17704 Console                   15   194ÿ360 
+opera.exe                     2660 Console                   15   181ÿ136 
+opera.exe                    26756 Console                   15   210ÿ144 
+opera.exe                    14044 Console                   15   483ÿ084 
+opera.exe                    23436 Console                   15   398ÿ456 
+opera.exe                    36460 Console                   15   393ÿ044 
+opera.exe                    24180 Console                   15   394ÿ436 
+opera.exe                    30028 Console                   15   210ÿ072 
+opera.exe                    34040 Console                   15   282ÿ668 
+opera.exe                     6764 Console                   15   205ÿ500 
+opera.exe                    24280 Console                   15   210ÿ312 
+steamwebhelper.exe           20860 Console                   15    20ÿ612 
+opera.exe                     7244 Console                   15   185ÿ392 
+opera.exe                    28752 Console                   15   311ÿ116 
+opera.exe                    22732 Console                   15   217ÿ228 
+opera.exe                    34840 Console                   15   218ÿ088 
+opera.exe                     4940 Console                   15   343ÿ224 
+dllhost.exe                  14796 Console                   15    13ÿ276 
+claude.exe                   13196 Console                   15   238ÿ752 
+claude.exe                   33392 Console                   15    32ÿ292 
+claude.exe                    9516 Console                   15   132ÿ216 
+claude.exe                   11068 Console                   15    63ÿ908 
+dllhost.exe                  13020 Console                   15     9ÿ440 
+claude.exe                   13380 Console                   15   440ÿ956 
+RuntimeBroker.exe            36712 Console                   15     9ÿ608 
+claude.exe                   33264 Console                   15   106ÿ836 
+claude.exe                    6932 Console                   15   112ÿ136 
+svchost.exe                  34624 Services                   0    34ÿ736 
+opera.exe                    31584 Console                   15   692ÿ280 
+svchost.exe                  30724 Services                   0    15ÿ540 
+xgamehelper.exe               6724 Console                   15    12ÿ536 
+XboxPcAppFT.exe              19092 Console                   15    34ÿ944 
+FileCoAuth.exe               10324 Console                   15    21ÿ352 
+RobloxPlayerBeta.exe         30608 Console                   15   153ÿ268 
+RobloxCrashHandler.exe       16168 Console                   15    33ÿ948 
+CurseForge.exe               20708 Console                   15   129ÿ052 
+CurseForge.exe               12340 Console                   15   131ÿ888 
+opera.exe                    19352 Console                   15    82ÿ116 
+cmd.exe                      19284 Console                   15     4ÿ952 
+conhost.exe                  28596 Console                   15    23ÿ920 
+opera.exe                    30780 Console                   15    38ÿ844 
+smartscreen.exe              18220 Console                   15    23ÿ984 
+SearchProtocolHost.exe       29920 Console                   15     8ÿ692 
+su_worker.exe                20532 Console                   15   285ÿ828 
+WmiPrvSE.exe                 23332 Services                   0    20ÿ400 
+svchost.exe                  27936 Services                   0    10ÿ180 
+unsecapp.exe                 26644 Console                   15     9ÿ992 
+wa_3rd_party_host_32.exe      9268 Console                   15    52ÿ344 
+conhost.exe                  21852 Console                   15    11ÿ240 
+svchost.exe                  29960 Services                   0    51ÿ836 
+wa_3rd_party_host_64.exe     36204 Console                   15    74ÿ180 
+conhost.exe                   1528 Console                   15    11ÿ220 
+svchost.exe                  13428 Services                   0     6ÿ516 
+svchost.exe                  33796 Services                   0    28ÿ184 
+audiodg.exe                  11064 Services                   0    20ÿ716 
+opera.exe                    25820 Console                   15    57ÿ692 
+tasklist.exe                 34852 Console                   15    10ÿ508 
+
+---------- C:\DOJO\PROCS.TXT: 300
+===== #09 ===== 
+ERROR disk quota exceeded for user1 
+ERROR disk quota exceeded for user2 
+ERROR disk quota exceeded for user3 
+ERROR disk quota exceeded for user4 
+ERROR disk quota exceeded for user5 
+ERROR disk quota exceeded for user6 
+ERROR disk quota exceeded for user7 
+===== #10 ===== 
+11
+===== #11 ===== 
+ ’®¬ Ά γαβΰ®©αβΆ¥ C ­¥ ¨¬¥¥β ¬¥βª¨.
+ ‘¥ΰ¨©­λ© ­®¬¥ΰ β®¬ : 7287-3D19
+
+ ‘®¤¥ΰ¦¨¬®¥ ― ―ª¨ C:\dojo\logs
+
+13.12.2026  13:40             1ÿ071 app.log
+               1 δ ©«®Ά          1ÿ071 ΅ ©β
+
+ ‘®¤¥ΰ¦¨¬®¥ ― ―ª¨ C:\dojo\backup
+
+13.12.2026  13:40             1ÿ071 app.log
+               1 δ ©«®Ά          1ÿ071 ΅ ©β
+               0 ― ―®ª  176ÿ137ÿ981ÿ952 ΅ ©β αΆ®΅®¤­®
+===== #12 ===== 
+ ’®¬ Ά γαβΰ®©αβΆ¥ C ­¥ ¨¬¥¥β ¬¥βª¨.
+ ‘¥ΰ¨©­λ© ­®¬¥ΰ β®¬ : 7287-3D19
+
+ ‘®¤¥ΰ¦¨¬®¥ ― ―ª¨ C:\
+
+” ©« ­¥ ­ ©¤¥­
+===== #13 ===== 
+
+gateway OK
+===== #14 ===== 
+1:INFO user1 login ok 
+10:INFO user10 login ok 
+11:INFO user11 login ok 
+12:INFO user12 login ok 
+13:INFO user13 login ok 
+14:INFO user14 login ok 
+15:INFO user15 login ok 
+16:INFO user16 login ok 
+17:INFO user17 login ok 
+18:INFO user18 login ok 
+19:INFO user19 login ok 
+31:ERROR disk quota exceeded for user1 
+38:WARN slow response for user1 
+===== #15 ===== 
+95 aidos
+88 dana
+79 timur
+72 zarina
+61 bekzat
+===== #16 ===== 
+
+¬ο ®΅ΰ §                      PID ¬ο α¥αα¨¨          ό α¥ ­α         ¬οβμ
+========================= ======== ================ =========== ============
+Registry                       172 Services                   0    99ÿ884 
+Memory Compression            3332 Services                   0   753ÿ908 
+NortonSvc.exe                 4684 Services                   0   119ÿ900 
+nllToolsSvc.exe               5040 Services                   0   136ÿ420 
+svchost.exe                   5972 Services                   0    64ÿ232 
+MsMpEng.exe                   6176 Services                   0   439ÿ220 
+aswEngSrv.exe                 9320 Services                   0    68ÿ052 
+OfficeClickToRun.exe         22228 Services                   0    55ÿ008 
+SearchIndexer.exe            26116 Services                   0    57ÿ528 
+dwm.exe                      31344 Console                   15    75ÿ160 
+nvcontainer.exe              26848 Console                   15    94ÿ364 
+GCC.exe                      12764 Console                   15    66ÿ968 
+explorer.exe                 19708 Console                   15   206ÿ808 
+StartMenuExperienceHost.e     6116 Console                   15    83ÿ200 
+SearchApp.exe                19476 Console                   15   282ÿ120 
+TextInputHost.exe            13104 Console                   15    74ÿ472 
+PhoneExperienceHost.exe      32332 Console                   15   133ÿ436 
+MuseHub.exe                  21816 Console                   15   126ÿ276 
+OneDrive.exe                 35736 Console                   15   127ÿ676 
+Bloody7.exe                  33704 Console                   15    83ÿ092 
+steam.exe                    29200 Console                   15    85ÿ724 
+steamwebhelper.exe            4932 Console                   15   148ÿ856 
+steamwebhelper.exe           10576 Console                   15   112ÿ244 
+steamwebhelper.exe           13064 Console                   15   259ÿ984 
+Discord.exe                  22020 Console                   15   245ÿ052 
+RiotClientServices.exe       30332 Console                   15    89ÿ276 
+Discord.exe                  17776 Console                   15   105ÿ956 
+Discord.exe                  27404 Console                   15    59ÿ212 
+Discord.exe                  14668 Console                   15   384ÿ484 
+Discord.exe                  24452 Console                   15    91ÿ204 
+EpicGamesLauncher.exe         8176 Console                   15   125ÿ576 
+EOSOverlayRenderer-Win64-    12620 Console                   15    90ÿ128 
+steamwebhelper.exe           26984 Console                   15   155ÿ440 
+CurseForge.exe               19808 Console                   15   155ÿ652 
+CurseForge.exe               35544 Console                   15   112ÿ304 
+CurseForge.exe               31112 Console                   15    64ÿ708 
+OneDrive.Sync.Service.exe    21108 Console                   15    81ÿ516 
+EOSOverlayRenderer-Win64-    28116 Console                   15    77ÿ212 
+CurseForge.exe               27156 Console                   15   154ÿ052 
+CurseForge.exe               14404 Console                   15   108ÿ740 
+Curse.Agent.Host.exe          2876 Console                   15   136ÿ072 
+ShellExperienceHost.exe      33372 Console                   15    67ÿ508 
+PSExpressBroker.exe          26708 Console                   15    94ÿ008 
+PSExpressCore.exe            36520 Console                   15   157ÿ508 
+RobloxPlayerBeta.exe         30608 Console                   15   154ÿ276 
+CurseForge.exe               20708 Console                   15   129ÿ072 
+CurseForge.exe               12340 Console                   15   131ÿ908 
+svchost.exe                  14936 Services                   0    57ÿ088 
+===== #17 ===== 
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       1632
+
+¬ο ®΅ΰ §                      PID ‘«γ¦΅λ                                      
+========================= ======== ============================================
+svchost.exe                   1632 RpcEptMapper, RpcSs                         
+===== #18 ===== ===== #19 ===== 
+16 bytes  C:\dojo\errors.txt 
+847 bytes  C:\dojo\hosts.bak 
+21 bytes  C:\dojo\notes.txt 
+23324 bytes  C:\dojo\procs.txt 
+51 bytes  C:\dojo\scores.txt 
+1071 bytes  C:\dojo\backup\app.log 
+1071 bytes  C:\dojo\logs\app.log 
+30130 bytes  C:\dojo\logs\evidence\output-all-challenges.txt 
+65237 bytes  C:\dojo\logs\evidence\screenshots\ch01.jpg 
+88240 bytes  C:\dojo\logs\evidence\screenshots\ch02.jpg 
+56111 bytes  C:\dojo\logs\evidence\screenshots\ch03.jpg 
+40809 bytes  C:\dojo\logs\evidence\screenshots\ch04.jpg 
+48228 bytes  C:\dojo\logs\evidence\screenshots\ch05.jpg 
+20508 bytes  C:\dojo\logs\evidence\screenshots\ch06.jpg.jpg 
+65755 bytes  C:\dojo\logs\evidence\screenshots\ch07.jpg 
+57416 bytes  C:\dojo\logs\evidence\screenshots\ch08.jpg 
+42428 bytes  C:\dojo\logs\evidence\screenshots\ch09.jpg 
+22623 bytes  C:\dojo\logs\evidence\screenshots\ch10.jpg 
+96585 bytes  C:\dojo\logs\evidence\screenshots\ch11.jpg 
+36547 bytes  C:\dojo\logs\evidence\screenshots\ch12.jpg 
+44014 bytes  C:\dojo\logs\evidence\screenshots\ch13.jpg 
+92986 bytes  C:\dojo\logs\evidence\screenshots\ch14.jpg 
+43998 bytes  C:\dojo\logs\evidence\screenshots\ch15.jpg 
+333544 bytes  C:\dojo\logs\evidence\screenshots\ch16.jpg 
+81187 bytes  C:\dojo\logs\evidence\screenshots\ch17.jpg 
+134782 bytes  C:\dojo\logs\evidence\screenshots\ch18.jpg 
+===== #20 ===== 
