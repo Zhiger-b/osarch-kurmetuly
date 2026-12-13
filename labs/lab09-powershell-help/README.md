@@ -105,4 +105,4 @@ The PowerShell help was self-contained for each task. The CMD help required reas
 
 ## Evidence
 
-- [evidence/cmd-equivalents](evidence/cmd-equivalents) — the cmd eqivalents of pwsh commands
+- [evidence/cmd-equivalents.txt](evidence/cmd-equivalents.txt) — the cmd eqivalents of pwsh commands
